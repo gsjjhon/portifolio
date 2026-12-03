@@ -1,0 +1,21 @@
+body {
+    background-image: url(wp13408607-metallica-computer-wallpapers.jpg);
+    color: white;
+    background-position: center;
+
+}
+
+a p{
+    background-color: rgb(114, 0, 0);
+    width: 30%;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-align: center;
+    margin: 15px auto;
+    transition: 0.5s all;
+}
+a p:hover{
+    background-color: rgb(255, 255, 255);
+    transform: scale(1.2);
+}
