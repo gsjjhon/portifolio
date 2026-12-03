@@ -1,3 +1,3 @@
 function cliquei(){
-    alert("vc me clicou ( | )")
+    alert("vc me clicou")
 }

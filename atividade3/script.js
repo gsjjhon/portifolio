@@ -1,13 +1,15 @@
-function parouimpar(){
-    let numero;
-    let resultado;
+function calcular(){
+    let nota1trim = Number(prompt("Digite a nota do primeiro trimestre:"));
+    let nota2trim = Number(prompt("Digite a nota do segundo trimestre:"));
+    
+    let resultado = 180-(nota1trim+nota2trim);
 
-    numero = Number(prompt("digite um numero"));
-    resultado = numero % 2;
+    if(resultado <= 0){
+        alert("Parabéns! você ja esta aprovado por nota!!!");
 
-    if(numero % 2 == 0){
-        alert("o numero é par");
-    }else{
-        alert("O numero é impar");
-}
+    } else {
+        alert("você precisa de " + resultado + " para passar de ano.");
+
+    }
+
 }

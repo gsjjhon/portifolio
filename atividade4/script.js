@@ -2,12 +2,12 @@ function parouimpar(){
     let numero;
     let resultado;
 
-    numero = Number(prompt("digite um numero"));
+    numero = Number(prompt("digite um numero:"));
     resultado = numero % 2;
 
     if(numero % 2 == 0){
-        alert("o numero é par");
+        alert("O número é par");
     }else{
-        alert("O numero é impar");
+        alert("O número é ímpar")
 }
 }
